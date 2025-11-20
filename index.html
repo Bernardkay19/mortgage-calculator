@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+    <link rel="stylesheet" href="style.css" />
+
+    <title>Frontend Mentor | Mortgage repayment calculator</title>
+
+    <!-- Feel free to remove these styles or customise in your own stylesheet 👍
+    <style>
+      .attribution {
+        font-size: 11px;
+        text-align: center;
+      }
+      .attribution a {
+        color: hsl(228, 45%, 44%);
+      }
+    </style> -->
+  </head>
+  <body>
+    <!-- main-container -->
+    <section class="container">
+      <section class="left-side">
+        <header>
+          <h1>Mortgage Calculator</h1>
+          <button class="clear" id="clearBtn">Clear All</button>
+        </header>
+        <form id="mortgage-form">
+          <label for="amount">Mortgage Amount</label>
+          <div class="input-wrap">
+            <p class="prefix">&euro;</p>
+            <input type="number" class="input" placeholder="300" id="amount" />
+          </div>
+          <section class="term-rate">
+            <section class="mortgage-term">
+              <label for="amount">Mortgage Term</label>
+              <div class="input-wrap">
+                <input
+                  type="number"
+                  class="input"
+                  placeholder="300"
+                  id="term"
+                />
+                <p class="suffix">years</p>
+              </div>
+            </section>
+            <section class="interest-rate">
+              <label for="amount">Interest Rate</label>
+              <div class="input-wrap">
+                <input
+                  type="number"
+                  class="input"
+                  placeholder="300"
+                  id="rate"
+                />
+                <p class="suffix">%</p>
+              </div>
+            </section>
+          </section>
+          <label for="mortgage-type">Mortgage Type</label>
+          <section class="Repayment">
+            <input
+              type="radio"
+              name="mortgage-type"
+              value="Repayment"
+              class="mortrepay"
+            />
+            <label for="mortgage-type">Repayment</label>
+          </section>
+          <section class="interest-only">
+            <input type="radio" name="mortgage-type" value=interest-only"
+            class="mort-int">
+            <label for="interest-only">Interest Only</label>
+          </section>
+        </form>
+        <button class="calc-repayments">
+          <img
+            src="assets/images/icon-calculator.svg"
+            alt="calculator"
+            class="calc-img"
+          />Calculate Repayments
+        </button>
+      </section>
+      <section class="right-side">
+        <section class="empty-results">
+          <img
+            src="assets/images/illustration-empty.svg"
+            alt="empty-illustration"
+          />
+          <h2>Results shown here</h2>
+          <p class="empty-text">
+            Complete the form and click "Calculate repayments" to see what your
+            monthly repayments would be.
+          </p>
+        </section>
+        <section class="results hidden">
+          <h2>Your Results</h2>
+          <p class="about">
+            Your results are shown below based on the information you provided.
+            To adjust the results, edit the form and click "Calculate
+            repayments" again.
+          </p>
+          <section class="result-amt">
+            <p class="rep-sum">Your monthly repayments</p>
+            <p class="amt" id="monthly">&euro;1,797.74</p>
+            <hr />
+            <p class="smry" id="total">Total you'll repay over the term</p>
+            <p>&euro;539,322.94</p>
+          </section>
+        </section>
+      </section>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
